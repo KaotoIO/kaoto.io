@@ -15,7 +15,7 @@ Whether you're transforming XML to JSON, merging multiple data sources, or apply
 
 - **Map data visually** using drag-and-drop between source and target fields
 - **Work with schemas** to visualize XML and JSON data structures
-- **Create conditional logic** with if, choose-when-otherwise, and for-each mappings
+- **Create conditional logic** with if, choose-when-otherwise, and for-each mappings, including automatic guards for optional fields
 - **Build complex transformations** using the XPath expression editor
 - **Test and validate** your mappings in real-time
 
@@ -31,7 +31,7 @@ Once you have the DataMapper added, dive into **[Attaching Schemas](./02-attachi
 
 After attaching your schemas, learn how to **[Create Mappings](./03-creating-mappings/)** between source and target fields using drag-and-drop or XPath expressions.
 
-As your transformations grow more complex, explore **[Conditional Mappings](./04-conditional-mappings/)** to add `if` and `choose-when-otherwise` logic. For iterating over collections, **[Loop Mappings](./05-loop-mappings/)** covers `for-each` and the grouping-based `for-each-group`.
+As your transformations grow more complex, explore **[Conditional Mappings](./04-conditional-mappings/)** to add `if` and `choose-when-otherwise` logic, and to see how optional-to-optional mappings are guarded automatically. For iterating over collections, **[Loop Mappings](./05-loop-mappings/)** covers `for-each` and the grouping-based `for-each-group`.
 
 To compute intermediate values and reuse them across mappings, **[Variables](./06-variables/)** explains how to define `xsl:variable` globally or locally and use them as draggable mapping sources.
 
