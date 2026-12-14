@@ -17,12 +17,9 @@ Before running integrations in Kaoto, ensure you have completed the installation
 
 ## Selecting an executor
 
-Starting with Kaoto 2.11, there's a new setting to select the runtime executor, which can be either `jbang` (default) or `camel-launcher` (experimental). This setting can be found in the same settings page as the Catalog library URL.
+Starting with Kaoto 2.11, there's a new setting to select the runtime executor, which can be either `camel-launcher` (default) or `jbang`. This setting can be found in the same settings page as the Catalog library URL.
 
 {{< image-sh src="setting-executor-selection.png" text="Setting the runtime executor" >}}
-
-> [!WARNING]
-> At the moment, the `camel-launcher` executor is experimental and may not work with all Apache Camel versions.
 
 ---
 
@@ -79,7 +76,7 @@ To run a single integration file:
 3. Click the **Play** button (▶️) next to the integration file name
 {{< image-sh src="play-single-route.png" text="Click the Play button next to your integration file" >}}
 
-4. A new terminal will open showing Camel JBang starting your integration
+4. A new terminal will open showing the Camel launcher starting your integration
 
 **Expected Output:**
 
@@ -187,7 +184,7 @@ To run all integrations in your entire workspace:
 **Problem**: Clicking the play button does nothing or shows an error.
 
 **Solutions**:
-- Verify JBang is installed by running: `jbang version`
+- In case of using the JBang executor, verify JBang is installed by running: `jbang version`
 - Check Java is installed by running: `java -version` (Java 17 or later required)
 - Look for error messages in the VS Code **Output** panel (View → Output)
 - Check the **Terminal** panel for startup errors
