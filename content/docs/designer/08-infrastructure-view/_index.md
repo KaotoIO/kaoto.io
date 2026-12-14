@@ -9,19 +9,6 @@ weight: 8
 
 The **Infrastructure view** is a Kaoto sidebar panel that integrates with `camel infra` to let you start, monitor, and stop backing services — databases, message brokers, and other infrastructure your integration depends on — without leaving VS Code.
 
-> [!NOTE]
-> The view is hidden by default and must be enabled in your VS Code settings before it appears.
-
----
-
-## Enabling the Infrastructure view
-
-1. Open **VS Code Settings** (`Ctrl+,` / `Cmd+,`) and search for `kaoto.infrastructure.enabled`.
-2. Check the **Kaoto › Infrastructure: Enabled** checkbox.
-3. The **Infrastructure** panel appears in the Kaoto sidebar.
-
-{{< image-sh src="infrastructure-settings.png" text="Enabling the Infrastructure view in VS Code Settings" >}}
-
 ---
 
 ## Starting a service
@@ -55,8 +42,9 @@ Hover over a service item to reveal its inline action buttons:
 
 | Action | Description |
 |--------|-------------|
-| **Stop** | Stops the service; a confirmation dialog prevents accidental stops |
-| **Show logs** | Opens the dedicated VS Code terminal for the service so you can inspect its output |
+| **Stop Infra Service** | Stops the service; a confirmation dialog prevents accidental stops |
+| **Follow Infra Logs** | Opens the dedicated VS Code terminal for the service so you can inspect its output |
+| **Open UI in VS Code** | In case the service supports it, open its UI console in the VS Code integrated browser |
 
 Right-click a service item for additional options:
 
@@ -64,6 +52,8 @@ Right-click a service item for additional options:
 |--------|-------------|
 | **Copy URL** | Copies the service address (`host:port`) to the clipboard, when available |
 | **Copy port** | Copies just the port number to the clipboard |
+| **Open UI in VS Code** | In case the service supports it, open its UI console in the VS Code integrated browser |
+| **Open UI in Browser** | In case the service supports it, open its UI console in the default browser |
 
 ---
 
