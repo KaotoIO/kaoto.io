@@ -157,7 +157,7 @@ Before running your integration, you need to configure Kaoto's run settings. Fol
    - This ensures VS Code picks up the new settings
 
 2. **Run the integration**: In Kaoto, click the **Run** button in the folder
-   - Kaoto will start your integration using JBang
+   - Kaoto will start your integration
    - You should see output in the terminal showing the integration starting up
 
 {{< image-sh src="run-button.png" text="Running the route" >}}

@@ -257,7 +257,7 @@ Your final route should look like this:
 
 1. Make sure Ollama is running with the Granite 4 model
 2. In Kaoto's toolbar, click the **Run** button. Make sure your application.properties and the new route are in the same folder.
-3. Kaoto will start your integration using JBang
+3. Kaoto will start your integration
 4. Watch the Design view to see your routes activate
 
 ### Test the Endpoint
