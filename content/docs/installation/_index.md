@@ -45,7 +45,7 @@ Before installing the Kaoto extension, ensure you have:
 #### Required Software
 
 - **[Visual Studio Code](https://code.visualstudio.com/)** - The code editor
-- **Java 17 or later** - Required for running Camel integrations locally, available from `JAVA_HOME` or the `PATH`. You can download it from [Adoptium](https://adoptium.net/)
+- **Java 17 or later** - Required for running Camel integrations locally and for the [Camel Language Server](/docs/camel-language-server/), available from `JAVA_HOME` or the `PATH`. You can download it from [Adoptium](https://adoptium.net/)
   - **Verify installation:**
     ```bash
     java -version
@@ -87,6 +87,7 @@ Before installing the Kaoto extension, ensure you have:
 - Local route execution with the Camel Launcher
 - YAML and XML DSL support
 - Real-time validation and error checking
+- Completion, validation, and documentation in the source editor with the [Camel Language Server](/docs/camel-language-server/)
 
 ---
 
