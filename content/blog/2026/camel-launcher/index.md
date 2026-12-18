@@ -46,7 +46,13 @@ Launchers are downloaded once and shared across all your VS Code windows, with a
 To provide a resilient developer experience, Kaoto includes built-in recovery paths when network or catalog constraints arise:
 
 - **Network Recovery:** If a launcher download fails due to network interruptions or dropped VPN connections, Kaoto displays an actionable notification with a **Retry** option. The run and deploy actions are hidden until the download succeeds, and come back on their own after that.
+
+{{< figure src="retry.png" alt="Notification showing Retry option when Camel Launcher download fails" caption="Actionable retry prompt when launcher download encounters network issues" class="image" >}}
+
 - **Legacy Catalog Support:** When selecting older Camel catalogs that predate the launcher (such as Camel 4.10 or earlier), Kaoto prompts you with a **Switch to JBang** action. Clicking it automatically configures your settings without requiring manual edits to `settings.json`.
+
+{{< figure src="switch-to-jbang.png" alt="Notification prompting to switch to JBang when launcher is unavailable for the selected catalog" caption="One-click switch to JBang for legacy runtime catalogs" class="image" >}}
+
 - **Instant Template Generation:** Creating a new Camel Route, Kamelet, or Pipe no longer invokes an external CLI process. Kaoto creates files instantly from built-in starter templates in the catalog with pre-populated IDs.
 
 ## Important Considerations
