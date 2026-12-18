@@ -44,16 +44,19 @@ Hover over a service item to reveal its inline action buttons:
 |--------|-------------|
 | **Stop Infra Service** | Stops the service; a confirmation dialog prevents accidental stops |
 | **Follow Infra Logs** | Opens the dedicated VS Code terminal for the service so you can inspect its output |
-| **Open UI in VS Code** | In case the service supports it, open its UI console in the VS Code integrated browser |
+| **Open UI in VS Code** | Opens the service's web UI in a VS Code tab, when the UI is running |
 
 Right-click a service item for additional options:
 
 | Action | Description |
 |--------|-------------|
 | **Copy URL** | Copies the service address (`host:port`) to the clipboard, when available |
-| **Copy port** | Copies just the port number to the clipboard |
-| **Open UI in VS Code** | In case the service supports it, open its UI console in the VS Code integrated browser |
-| **Open UI in Browser** | In case the service supports it, open its UI console in the default browser |
+| **Copy Port** | Copies just the port number to the clipboard |
+| **Open UI in VS Code** | Opens the service's web UI in a VS Code tab, when the UI is running |
+| **Open UI in Browser** | Opens the service's web UI in your default browser, when the UI is running |
+
+> [!NOTE]
+> The **Open UI** actions only appear while the service's web UI is running. When a service supports a UI that is not running, the view shows `UI available but not running` next to it.
 
 ---
 
