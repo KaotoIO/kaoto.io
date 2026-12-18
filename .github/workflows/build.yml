@@ -46,7 +46,7 @@ jobs:
 
     - name: Setup pnpm
       if: hashFiles('package.json') != ''
-      uses: pnpm/action-setup@f520eceda224fe1a4aed5a2a27a194379a409996 # v6
+      uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # v6
 
     - name: Get Hugo Version
       id: hugo-version
