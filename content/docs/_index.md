@@ -45,6 +45,7 @@ This documentation is organized into several sections that you can access from t
 - **[Beans](beans/)** - Configure and use beans in your Camel routes
 - **[Custom Kamelets](designer/07-custom-kamelets/)** - Build reusable Kamelets and use them across routes from the catalog
 - **[Testing](testing-citrus/)** - Write and run automated tests for your Camel integrations using the Citrus framework
+- **[Camel Language Server](camel-language-server/)** - Get completion, validation, and documentation while you edit the source of your integrations
 
 
 <!--
