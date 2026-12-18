@@ -17,7 +17,10 @@ Before running integrations in Kaoto, ensure you have completed the installation
 
 ## Selecting an executor
 
-Starting with Kaoto 2.11, there's a new setting to select the runtime executor, which can be either `camel-launcher` (default) or `jbang`. This setting can be found in the same settings page as the Catalog library URL.
+The `kaoto.executor.type` setting selects the runtime executor, which can be either `camel-launcher` or `jbang`. Since Kaoto 2.15, `camel-launcher` is the default; in earlier versions it was `jbang`. This setting can be found in the same settings page as the Catalog library URL.
+
+- **`camel-launcher`** only needs Java 17 or later. Kaoto downloads the [Camel Launcher](https://camel.apache.org/manual/camel-jbang-launcher.html) that matches the selected runtime catalog.
+- **`jbang`** needs [JBang](https://www.jbang.dev/download/) to be installed. Use it for catalogs without a Camel Launcher, such as Camel 4.10.
 
 {{< image-sh src="setting-executor-selection.png" text="Setting the runtime executor" >}}
 
@@ -76,7 +79,7 @@ To run a single integration file:
 3. Click the **Play** button (▶️) next to the integration file name
 {{< image-sh src="play-single-route.png" text="Click the Play button next to your integration file" >}}
 
-4. A new terminal will open showing the Camel launcher starting your integration
+4. A new terminal will open showing the Camel Launcher starting your integration
 
 **Expected Output:**
 
@@ -184,8 +187,8 @@ To run all integrations in your entire workspace:
 **Problem**: Clicking the play button does nothing or shows an error.
 
 **Solutions**:
-- In case of using the JBang executor, verify JBang is installed by running: `jbang version`
 - Check Java is installed by running: `java -version` (Java 17 or later required)
+- If you use the `jbang` executor, verify JBang is installed by running: `jbang version`
 - Look for error messages in the VS Code **Output** panel (View → Output)
 - Check the **Terminal** panel for startup errors
 - Ensure your integration file has valid YAML/XML syntax

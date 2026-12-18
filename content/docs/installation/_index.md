@@ -45,7 +45,15 @@ Before installing the Kaoto extension, ensure you have:
 #### Required Software
 
 - **[Visual Studio Code](https://code.visualstudio.com/)** - The code editor
-- **[JBang](https://www.jbang.dev/download/)** - Required for running Camel integrations locally
+- **Java 17 or later** - Required for running Camel integrations locally, available from `JAVA_HOME` or the `PATH`. You can download it from [Adoptium](https://adoptium.net/)
+  - **Verify installation:**
+    ```bash
+    java -version
+    ```
+
+#### Optional Software
+
+- **[JBang](https://www.jbang.dev/download/)** - Only needed for Citrus tests that run a Camel route, for runtime catalogs without a Camel Launcher (such as Camel 4.10), or if you set the [executor](/docs/designer/05-executing-integrations/#selecting-an-executor) to `jbang`
   - **macOS/Linux:**
     ```bash
     curl -Ls https://sh.jbang.dev | bash -s - trust add https://github.com/apache/camel
@@ -57,7 +65,7 @@ Before installing the Kaoto extension, ensure you have:
     ```
 
 > [!NOTE]
-> **JBang is the only hard requirement.** The Kaoto extension will automatically install Camel CLI, and other required dependencies as needed during extension installation and first use.
+> Since Kaoto 2.15, JBang is no longer required to run your integrations. The Kaoto extension automatically downloads the [Camel Launcher](https://camel.apache.org/manual/camel-jbang-launcher.html) that matches the selected runtime catalog.
 
 ### Install the Kaoto VS Code Extension
 
@@ -76,7 +84,7 @@ Before installing the Kaoto extension, ensure you have:
 **What you get:**
 - Visual designer for Apache Camel routes
 - Integrated catalog of Camel components and patterns
-- Local route execution with Camel JBang
+- Local route execution with the Camel Launcher
 - YAML and XML DSL support
 - Real-time validation and error checking
 
@@ -142,7 +150,7 @@ After installation, verify that Kaoto is working correctly:
 - Restart VS Code after installation
 - Check the Extensions view to confirm installation
 
-**JBang not found:**
+**JBang not found** (only when JBang is needed):
 - Verify JBang is installed: `jbang version`
 - Ensure your PATH includes JBang binaries
 

@@ -379,7 +379,7 @@ Your final route file should now have one REST block with two operations and two
 
 1. Ensure your `application.properties` file has your RapidAPI key
 2. In Kaoto, click the **Run: folder** button in the folder
-3. Kaoto will start your integration using JBang
+3. Kaoto will start your integration
 
 ### Test the Popular Books Endpoint
 
