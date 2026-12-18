@@ -1,6 +1,6 @@
 ---
 title: "One Less Thing to Install: Kaoto Now Runs Camel for You"
-date: 2026-10-15
+date: 2026-12-18
 summary: Kaoto 2.15 replaces Camel JBang with the official Camel Launcher by default, removing external CLI prerequisites and streamlining run, deploy, and export workflows.
 authors:
   - Shivam
@@ -22,11 +22,11 @@ Starting in **Kaoto 2.15 for VS Code**, that prerequisite is no longer required.
 
 ## What Changed?
 
-Kaoto now executes your integrations using the official [Camel Launcher](https://camel.apache.org/manual/camel-jbang-launcher.html) instead of standalone Camel JBang. The launcher is a self-contained JAR published directly by the Apache Camel project, and Kaoto downloads it automatically the first time you run an integration.
+Kaoto now executes your integrations using the official [Camel Launcher](https://camel.apache.org/manual/camel-jbang-launcher.html) instead of standalone Camel JBang. The launcher is a self-contained JAR published directly by the Apache Camel project, and Kaoto downloads it automatically in the background when it starts or when you select another runtime catalog.
 
 The only prerequisite is now **Java 17 or newer**, configured in your `JAVA_HOME` or system `PATH`.
 
-Open your route, click **Run**, and it runs immediately. Export and deploy actions work seamlessly the same way—no external CLI to install and no CLI versions to keep up to date.
+Open your route and click **Run**. Export and deploy actions use the launcher too—no external CLI to install and no CLI versions to keep up to date.
 
 First introduced as an opt-in preview in Kaoto 2.11, the Camel Launcher has been polished across several releases and is now the default execution engine for all users.
 
@@ -45,7 +45,7 @@ Launchers are downloaded once and shared across all your VS Code windows, with a
 
 To provide a resilient developer experience, Kaoto includes built-in recovery paths when network or catalog constraints arise:
 
-- **Network Recovery:** If a launcher download fails due to network interruptions or dropped VPN connections, Kaoto displays an actionable notification with a **Retry** option rather than disabling run and deploy actions.
+- **Network Recovery:** If a launcher download fails due to network interruptions or dropped VPN connections, Kaoto displays an actionable notification with a **Retry** option. The run and deploy actions are hidden until the download succeeds, and come back on their own after that.
 - **Legacy Catalog Support:** When selecting older Camel catalogs that predate the launcher (such as Camel 4.10 or earlier), Kaoto prompts you with a **Switch to JBang** action. Clicking it automatically configures your settings without requiring manual edits to `settings.json`.
 - **Instant Template Generation:** Creating a new Camel Route, Kamelet, or Pipe no longer invokes an external CLI process. Kaoto creates files instantly from built-in starter templates in the catalog with pre-populated IDs.
 
@@ -54,7 +54,7 @@ To provide a resilient developer experience, Kaoto includes built-in recovery pa
 Here are two key details to keep in mind:
 
 - **Citrus Integration Tests:** Citrus tests that execute Camel routes still rely on JBang internally to bootstrap the route. If you write Citrus tests, keep JBang installed in your environment.
-- **Deployment on Red Hat Camel Main Catalogs:** Deploying integrations when using Red Hat builds of Camel Main catalogs is currently awaiting downstream plugin publication. In the interim, select a community catalog (such as Camel Main 4.22.2 or newer) to deploy. Running and exporting routes continue to work as expected on Red Hat catalogs.
+- **Deployment on Red Hat Camel Main Catalogs:** Deploying with the Red Hat catalogs of Camel Main, including the default catalog, is coming in an upcoming release. In the meantime, select a community catalog (such as Camel Main 4.22.2 or newer) to deploy. Running and exporting routes already work with the Red Hat catalogs.
 
 ## Prefer JBang? Backward Compatibility is Preserved
 
