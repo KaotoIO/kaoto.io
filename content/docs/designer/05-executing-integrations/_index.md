@@ -223,6 +223,24 @@ To run all integrations in your entire workspace:
 - Use unique IDs for all integrations and components
 - Consider running integrations in separate folders
 
+### Stale Cache After Extension or Catalog Upgrades
+
+**Problem**: Integrations fail to run, throw unexpected dependency errors, or do not reflect updated catalog definitions after upgrading the Kaoto extension or changing Camel versions.
+
+**Solutions**:
+Camel JBang caches downloaded dependencies, catalogs, and runtime artifacts locally in your user home directory as well as within the workspace. Clear these cache directories to force a fresh download:
+
+- **macOS / Linux**:
+  ```bash
+  rm -rf ~/.jbang ~/.camel
+  ```
+- **Windows (PowerShell)**:
+  ```powershell
+  Remove-Item -Recurse -Force "$HOME\.jbang", "$HOME\.camel"
+  ```
+- In your workspace, also delete any local `.camel-jbang` and `.camel-jbang-run` temporary folders if present.
+- Restart VS Code and re-run your integration.
+
 ---
 ## Best Practices
 

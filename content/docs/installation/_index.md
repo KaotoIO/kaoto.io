@@ -163,6 +163,10 @@ After installation, verify that Kaoto is working correctly:
 - Verify Java 17 or later is installed: `java -version`
 - Set JAVA_HOME environment variable if needed
 
+**Issues after upgrading Kaoto or Camel dependencies:**
+- JBang and Camel CLI cache runtime dependencies and catalogs locally in user home directories (`~/.jbang` and `~/.camel`).
+- Delete these folders (`rm -rf ~/.jbang ~/.camel` on macOS/Linux or `Remove-Item -Recurse -Force "$HOME\.jbang", "$HOME\.camel"` on Windows PowerShell) and restart VS Code if you encounter unexpected errors or dependency conflicts after an update.
+
 ### Getting Help
 
 If you encounter issues:

@@ -90,3 +90,7 @@ For a different Kamelets catalog version, the `--kamelets or -k` flag can be spe
 {{< image-sh src="runtime-selector.png" text="Kaoto runtime selector" >}}
 
 4. Restart Kaoto for the changes to have effect
+
+> [!TIP]
+> **Cache invalidation on catalog or version changes**:
+> When switching to a new catalog or updating Camel versions, JBang and Camel might retain cached artifacts in `~/.jbang` and `~/.camel` in your user home directory. If you encounter missing components, obsolete schemas, or dependency mismatches, clear these cache folders (`rm -rf ~/.jbang ~/.camel` on macOS/Linux or `Remove-Item -Recurse -Force "$HOME\.jbang", "$HOME\.camel"` on Windows PowerShell) as well as any `.camel-jbang` / `.camel-jbang-run` folders in your workspace, and restart VS Code.
