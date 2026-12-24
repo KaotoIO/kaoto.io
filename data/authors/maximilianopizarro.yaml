@@ -1,0 +1,17 @@
+schema: hugoblox/author/v1
+slug: maximilianopizarro
+is_owner: false
+name:
+  display: Maximiliano Pizarro
+  given: Maximiliano
+  family: Pizarro
+  pronunciation: Maximiliano Pizarro
+role: Guest Author
+bio: Specialist Solution Architect. Open source contributor focused on Kubernetes operators, Apache Camel, and OpenShift integration.
+links:
+  - icon: brands/github
+    url: https://github.com/maximilianoPizarro
+    label: GitHub
+  - icon: brands/linkedin
+    url: https://www.linkedin.com/in/maximiliano-gregorio-pizarro-consultor-it/
+    label: LinkedIn
